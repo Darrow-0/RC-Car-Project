@@ -14,7 +14,12 @@
 - Twisting the same-side wires together was very annoying, as the amount of exposed copper was never equal, so the tied length was uneven.
 - Looping one side of the motor wires through the terminals on the motors was very annoying, wires got unraveled so very time consuming to get each wire strand to fit through hole and tie it securely.
 - Used copilot for planning
-- 
+
+ ## Each Component's Use
+ - Still don't really understand what each component is doing
+ - know that the IR remote sends a signal to IR receiver which sends a signal to the UNO R3 which sends a signal to the motor drive which sends a signal to certain motors.
+ - All based on the button pressed on IR remote. Each usable button is programmed to move certain motor, so code is doing the work?
+ - The 4 AA batteries each at 1.5V are providing 6V total, 
 
 ## Future Improvements 
 - Remove the breadboard and still let the IR receiver get 5V?
